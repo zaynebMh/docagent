@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DocAgent · Analyse multi-agents de documents</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%236d4aff'/%3E%3Cpath d='M10 8h8l5 5v11H10z' fill='white'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="/static/app.css">
+<script>try{var t=localStorage.getItem('docagent-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+</head>
+<body>
+<header class="topbar">
+  <a class="logo" href="#/"><span class="logo-mark" aria-hidden="true"></span>DocAgent</a>
+  <nav class="mainnav" aria-label="Navigation principale">
+    <a href="#/documents" data-nav="documents">Documents</a>
+    <a href="#/import" data-nav="import">Importer</a>
+  </nav>
+  <div class="topbar-right">
+    <span id="mode-badge" class="mode-badge" title="Mode de fonctionnement des agents">…</span>
+    <button id="theme-toggle" class="icon-btn" type="button" aria-label="Basculer mode clair / sombre">◐</button>
+  </div>
+</header>
+<main id="app" tabindex="-1"></main>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="/static/app.js"></script>
+</body>
+</html>
